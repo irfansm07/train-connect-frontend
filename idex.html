@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Train Booking - Never Miss a Journey</title>
+    <link rel="stylesheet" href="train.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🚂 Smart Train Booking</div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#booking" class="cta-nav">Book Now</a>
+            </div>
+            <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+            <div class="hero-badge">✨ India's Most Intelligent Train Booking Platform</div>
+            <h1 class="hero-title">Book Train Tickets<br><span class="gradient-text">Smarter Than Ever</span></h1>
+            <p class="hero-subtitle">Find direct or multi-segment tickets on the same train. Never let sold-out tickets stop your journey!</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn-primary">Start Your Journey</a>
+                <a href="#features" class="btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Happy Travelers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">Success Rate</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Revolutionary Features</h2>
+                <p>Experience train booking like never before with our cutting-edge technology</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Smart Segment Search</h3>
+                    <p>Our AI-powered system finds available segments on the same train when direct tickets are sold out. Book from A to B via C without changing trains!</p>
+                    <div class="feature-tag">Exclusive Feature</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔔</div>
+                    <h3>Real-Time Notifications</h3>
+                    <p>Get instant alerts via email or SMS when tickets become available for your desired route. Never miss an opportunity!</p>
+                    <div class="feature-tag">Popular</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast Search</h3>
+                    <p>Search across multiple trains and routes in milliseconds. Our optimized engine delivers results faster than traditional platforms.</p>
+                    <div class="feature-tag">Fast</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💡</div>
+                    <h3>Intelligent Suggestions</h3>
+                    <p>Get personalized route recommendations based on availability, journey time, and your preferences.</p>
+                    <div class="feature-tag">Smart</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Secure Booking</h3>
+                    <p>Bank-grade encryption and secure payment gateways ensure your data and transactions are always protected.</p>
+                    <div class="feature-tag">Trusted</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Book on-the-go with our fully responsive design. Perfect experience on any device, anywhere, anytime.</p>
+                    <div class="feature-tag">Responsive</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Book your perfect journey in just 3 simple steps</p>
+            </div>
+            <div class="steps-container">
+                <div class="step" data-step="1">
+                    <div class="station-wrapper">
+                        <div class="station-platform">
+                            <div class="platform-line"></div>
+                            <div class="station-building">🏛️</div>
+                        </div>
+                        <div class="step-number">1</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Enter Journey Details</h3>
+                        <p>Select your source, destination, date, and preferred class. Our system starts working instantly.</p>
+                    </div>
+                    <div class="railway-track">
+                        <div class="track-line"></div>
+                        <div class="track-ties"></div>
+                    </div>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="station-wrapper">
+                        <div class="station-platform">
+                            <div class="platform-line"></div>
+                            <div class="station-building">🏛️</div>
+                        </div>
+                        <div class="step-number">2</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Smart Search Results</h3>
+                        <p>View direct tickets and intelligent multi-segment options on the same train. See all possibilities at once!</p>
+                    </div>
+                    <div class="railway-track">
+                        <div class="track-line"></div>
+                        <div class="track-ties"></div>
+                    </div>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="station-wrapper">
+                        <div class="station-platform">
+                            <div class="platform-line"></div>
+                            <div class="station-building destination">🏛️</div>
+                            <div class="destination-flag">🎯</div>
+                        </div>
+                        <div class="step-number">3</div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Book & Travel</h3>
+                        <p>Select your preferred option and complete booking securely. Get instant confirmation and travel worry-free!</p>
+                    </div>
+                </div>
+            </div>
+            <div class="train-animation">
+                <div class="animated-train">
+                    <div class="train-engine">
+                        <div class="train-front">🚂</div>
+                        <div class="train-smoke">💨</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <div class="container">
+            <div class="benefits-content">
+                <div class="benefits-text">
+                    <h2>Why Choose Smart Train Booking?</h2>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✅</div>
+                        <div>
+                            <h4>Never Miss a Journey</h4>
+                            <p>Find tickets even when others say "Sold Out". Our multi-segment technology opens new possibilities.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✅</div>
+                        <div>
+                            <h4>Save Time & Money</h4>
+                            <p>No need to check multiple platforms or waste time. Get all options in one place instantly.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✅</div>
+                        <div>
+                            <h4>Stay On Same Train</h4>
+                            <p>Unlike connecting trains, our segment booking keeps you on the same train. Just change seats at intermediate stations.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">✅</div>
+                        <div>
+                            <h4>Transparent Information</h4>
+                            <p>See exact seat availability, journey times, and booking requirements upfront. No hidden surprises.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="benefits-visual">
+                    <div class="visual-card">
+                        <div class="visual-header">Traditional Booking</div>
+                        <div class="visual-item cross">❌ Limited to direct tickets only</div>
+                        <div class="visual-item cross">❌ Sold out = No options</div>
+                        <div class="visual-item cross">❌ Manual checking required</div>
+                        <div class="visual-item cross">❌ Time consuming process</div>
+                    </div>
+                    <div class="visual-card highlight">
+                        <div class="visual-header">Smart Booking</div>
+                        <div class="visual-item check">✅ Direct + Segment options</div>
+                        <div class="visual-item check">✅ Multiple alternatives shown</div>
+                        <div class="visual-item check">✅ Automated intelligent search</div>
+                        <div class="visual-item check">✅ Instant results</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Users Say</h2>
+                <p>Join thousands of happy travelers who never miss their journey</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"I couldn't believe it! The direct ticket was sold out, but Smart Train Booking found me a segment option on the same train. Brilliant technology!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">R</div>
+                        <div>
+                            <div class="author-name">Rajesh Kumar</div>
+                            <div class="author-location">Mumbai → Delhi</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The notification feature is a game-changer. I got an alert within hours and successfully booked my tickets. Highly recommend!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">P</div>
+                        <div>
+                            <div class="author-name">Priya Sharma</div>
+                            <div class="author-location">Bangalore → Chennai</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Simple, fast, and incredibly smart. This is how train booking should be in 2025. No more struggling with sold-out tickets!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div>
+                            <div class="author-name">Amit Patel</div>
+                            <div class="author-location">Hyderabad → Kolkata</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Book Your Journey</h2>
+                <p>Find direct or multi-segment tickets on the same train</p>
+            </div>
+            
+            <div class="search-card">
+                <form id="searchForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="from">From</label>
+                            <select id="from" required>
+                                <option value="">Select Station</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Bangalore">Bangalore</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Nagpur">Nagpur</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="to">To</label>
+                            <select id="to" required>
+                                <option value="">Select Station</option>
+                                <option value="Hyderabad">Hyderabad</option>
+                                <option value="Mumbai">Mumbai</option>
+                                <option value="Delhi">Delhi</option>
+                                <option value="Bangalore">Bangalore</option>
+                                <option value="Chennai">Chennai</option>
+                                <option value="Kolkata">Kolkata</option>
+                                <option value="Pune">Pune</option>
+                                <option value="Nagpur">Nagpur</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Journey Date</label>
+                            <input type="date" id="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="class">Class</label>
+                            <select id="class" required>
+                                <option value="3A">3AC</option>
+                                <option value="2A">2AC</option>
+                                <option value="1A">1AC</option>
+                                <option value="SL">Sleeper</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="search-btn">Search Trains</button>
+                </form>
+            </div>
+
+            <div id="resultsSection" class="results-section"></div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Train Booking Experience?</h2>
+                <p>Join thousands of smart travelers who never let sold-out tickets stop their journey</p>
+                <a href="#booking" class="btn-primary large">Start Booking Now</a>
+                <p class="cta-note">No registration required • Instant results • 100% Secure</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🚂 Smart Train Booking</h3>
+                    <p>India's most intelligent train booking platform. Find tickets even when they're sold out.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#booking">Book Now</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">FAQs</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Refund Policy</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Smart Train Booking. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Modal -->
+    <div id="notificationModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeModal()">&times;</span>
+            <div class="modal-header">Set Notification</div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your@email.com">
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX">
+            </div>
+            <button class="notify-btn" onclick="submitNotification()">Notify Me</button>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" onclick="closeSuccessModal()">&times;</span>
+            <div class="success-icon">✅</div>
+            <div class="modal-header" style="text-align: center;">Notification Set!</div>
+            <p style="text-align: center; color: #666;">We'll notify you when tickets become available for your route.</p>
+        </div>
+    </div>
+
+    <script src="train.js"></script>
+</body>
+</html>
